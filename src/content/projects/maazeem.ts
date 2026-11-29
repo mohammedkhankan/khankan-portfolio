@@ -39,8 +39,8 @@ export const maazeem: Project = {
     { name: "Docker Compose" },
     { name: "WhatsApp Cloud API", note: { ar: "الكود جاهز، التفعيل بانتظار موافقة Meta", en: "code complete, awaiting Meta approval" } },
   ],
-  accent: { dark: "#c9a6ec", light: "#5b2f84" },
-  chapter: { bg: "linear-gradient(160deg,#221434 0%,#362248 45%,#553473 100%)", ink: "#f4ecfb", sub: "#cbb8de", dark: true },
+  accent: { dark: "#e3a9d0", light: "#6b1f55" },
+  chapter: { bg: "linear-gradient(160deg,#2a0a22 0%,#3f1233 45%,#5c1a48 100%)", ink: "#fbeef6", sub: "#dcb8cf", dark: true },
   proof: [
     { value: { ar: "إرسال رسمي", en: "Official sending" }, label: { ar: "عبر واتساب Meta، أو عبر بوت خاص بمعازيم", en: "Through WhatsApp via Meta, or through MAAZEEM's own bot" } },
     { value: { ar: "باركود مخصص", en: "Custom QR" }, label: { ar: "يُضبط حسب المناسبة: يظهر دائماً أو بعد قبول الدعوة فقط", en: "A QR code set per event: always visible, or shown only after the guest accepts" } },
