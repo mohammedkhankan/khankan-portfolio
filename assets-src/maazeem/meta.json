@@ -1,8 +1,8 @@
 {
  "00-hero.webp": {
   "alt": {
-   "ar": "لوحة المناسبة ودعوة الضيف على الجوال",
-   "en": "Event dashboard and a guest invitation on mobile"
+   "ar": "الصفحة الرئيسية الجديدة لمعازيم: دعوة الضيف وبطاقة الدخول وتأكيد الحضور",
+   "en": "MAAZEEM's new homepage: guest invitation, entry card and RSVP tracking"
   },
   "order": 0,
   "role": "hero"

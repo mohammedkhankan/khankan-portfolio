@@ -1,8 +1,8 @@
 [
   {
     "file": "00-hero",
-    "width": 3000,
-    "height": 1800,
+    "width": 2000,
+    "height": 1200,
     "sizes": [
       640,
       1280,
@@ -10,12 +10,12 @@
     ],
     "orientation": "landscape",
     "alt": {
-      "ar": "لوحة المناسبة ودعوة الضيف على الجوال",
-      "en": "Event dashboard and a guest invitation on mobile"
+      "ar": "الصفحة الرئيسية الجديدة لمعازيم: دعوة الضيف وبطاقة الدخول وتأكيد الحضور",
+      "en": "MAAZEEM's new homepage: guest invitation, entry card and RSVP tracking"
     },
     "role": "hero",
     "order": 0,
-    "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAwAgCdASoQAAoAA4BaJYgC7AYuRvtjdsQ4MAD+TybGP0vv0Nrq11onoaI15IMcLHdQSZOwKInQUyemuC5LZg9TbiYO/C4DLg8tNiKbIflTba72AAA="
+    "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAQCdASoQAAoAA4BaJZACdAD0QmLzdIAA/vSTvOV4xyk97CSGdyHLYpqMslzu+/JsHNnDU6OnGlzF8mdR7F2r2jFe18NSzqZlcL5CKmnFX+lKIAA="
   },
   {
     "file": "01-dashboard",
