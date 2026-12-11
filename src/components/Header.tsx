@@ -11,6 +11,7 @@ const NAV = [
   { key: "work", path: "/projects" },
   { key: "about", path: "/about" },
   { key: "experience", path: "/experience" },
+  { key: "updates", path: "/updates" },
   { key: "contact", path: "/contact" },
 ] as const;
 

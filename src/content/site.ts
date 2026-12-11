@@ -40,6 +40,7 @@ export const ui = {
     work: { ar: "المشاريع", en: "Work" },
     about: { ar: "نبذة", en: "About" },
     experience: { ar: "القيادة والخبرة", en: "Leadership" },
+    updates: { ar: "التطويرات", en: "Updates" },
     contact: { ar: "تواصل", en: "Contact" },
     privacy: { ar: "الخصوصية", en: "Privacy" },
   },
