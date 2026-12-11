@@ -186,3 +186,31 @@ dialog.lightbox::backdrop { background: rgb(8 12 22 / 0.96); }
 .ruled > * { border-bottom: 1px solid var(--c-line); border-inline-end: 1px solid var(--c-line); }
 /* Theme toggle icon follows the page theme, not a local data-theme override. */
 html[data-theme="dark"] .when-light, html:not([data-theme="dark"]) .when-dark { display: none; }
+
+/* RUKN storefront stage */
+.rukn-stage {
+  background:
+    radial-gradient(60% 50% at 50% 38%, rgb(134 185 143 / 0.22), transparent 70%),
+    radial-gradient(1px 1px at 1px 1px, rgb(255 255 255 / 0.08) 1px, transparent 0) 0 0 / 28px 28px,
+    linear-gradient(180deg, #0b2418 0%, #123d26 55%, #0e2c1c 100%);
+}
+.stage-glow { position: absolute; inset: 12% 6% -6%; border-radius: 50%; background: radial-gradient(closest-side, rgb(240 199 94 / 0.22), transparent); filter: blur(30px); }
+.stage-badge {
+  display: inline-flex; align-items: center; gap: 0.55rem; padding: 0.55rem 1rem; border-radius: 999px;
+  background: rgb(255 255 255 / 0.92); color: #123d26; font-size: var(--text-sm); font-weight: 500;
+  box-shadow: 0 12px 30px -10px rgb(0 0 0 / 0.45); backdrop-filter: blur(8px);
+  animation: bob 6s ease-in-out infinite;
+}
+.stage-badge.static { animation: none; background: rgb(255 255 255 / 0.1); color: #eef5ef; box-shadow: none; }
+.step-num { color: transparent; -webkit-text-stroke: 1.5px rgb(240 199 94 / 0.85); }
+@keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+@keyframes floaty { 0%, 100% { transform: translateY(0) rotate(var(--r, 0deg)); } 50% { transform: translateY(-14px) rotate(var(--r, 0deg)); } }
+.floaty { transform: rotate(var(--r, 0deg)); animation: floaty 8s ease-in-out infinite; }
+.floaty-late { animation-delay: -4s; }
+@keyframes marquee { to { transform: translateX(-50%); } }
+@keyframes marquee-rtl { to { transform: translateX(50%); } }
+.marquee { animation: marquee 60s linear infinite; }
+.marquee-rtl { animation-name: marquee-rtl; }
+@media (prefers-reduced-motion: reduce) {
+  .floaty, .stage-badge, .marquee { animation: none; }
+}

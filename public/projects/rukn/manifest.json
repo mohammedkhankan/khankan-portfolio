@@ -15,7 +15,7 @@
     },
     "role": "hero",
     "order": 0,
-    "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAQCdASoQAAoAA4BaJZQAApp6jWy4AAD+a12h39T6SOPH5p9JMUp/y3bwM90oXUM/ui0FmMa5sOizU78UU+/eMfVFNQEGvUaAAA=="
+    "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAQCdASoQAAoAA4BaJZQAAp2xGLfBgAD+a12nQeUYyV3BasEB5t4TTauNpOjz7gkbWv6/EG/axQf9mcXoxuE+UtjCp4CFPwcf8nwo4AA="
   },
   {
     "file": "01-dashboard",
@@ -181,12 +181,12 @@
   },
   {
     "file": "10-storefront-desktop",
-    "width": 1524,
-    "height": 1928,
+    "width": 1640,
+    "height": 1984,
     "sizes": [
       640,
       1280,
-      1524
+      1640
     ],
     "orientation": "portrait",
     "alt": {
@@ -195,7 +195,7 @@
     },
     "role": "mobile",
     "order": 10,
-    "blur": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAADQAwCdASoQABQAPu1iqU2ppaOiMAgBMB2JQBZwBDn8hFDzNXQBmAAA/fB902Q9dbQK+FVdqjuKVi1bYGT3pyRSydDXvtU/BVOHXRLlfArUidhUvWi1F5947WDA+u+9qRfKlAb7VkgDklu8WgKisKgUbk3LUQZDELP1UlUQCu6gu39Qmvir2K/vAEAAAA=="
+    "blur": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADQAwCdASoQABMAPu1iqU2ppaOiMAgBMB2JZQDE2CHpQnvvECE3O0AA/uDXmKZ4e1xs4tGFmAzraVa1sH6Wrovo1z3JWP4kDpAis3SOPLhD+cu0ZW0uSyLeYoeqVWJ5e95RKfVzriM69utwMhV0zHOOpc8Q2wAA"
   },
   {
     "file": "11-storefront-mobile-showcase",
@@ -212,7 +212,7 @@
     },
     "role": "mobile",
     "order": 11,
-    "blur": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAADQBACdASoQABsAPu1iqU2ppaOiMAgBMB2JZACw7dwLgTcJWuq1xXzFpOkWO5yAAAD+6GbZ3jMmKzTVhZMUE0XAJj4DeAmo25VKxWWwTyGQIjfQf3Yf5iPNKUYJKg+J+hIIM1ObdY46Ut3vPmTz70B/vDXa9jbkg5n64/gvyGVJNrNvhU7g0dlqwa7IDpYHl8efmai00PW2Yr3e6KDeSd2h94J6G4OQsCLcw+l/kUEfBaYNADmmdgBkEC5/vkdcsz4AAA=="
+    "blur": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAADwBACdASoQABsAPu1iqU2ppaOiMAgBMB2JQBYeDgLICwTzMxYVP2FbmfnwQZVw6cAA/uuLCcWSdJ351c9myqxjFzQ4vVmVDsi8dc4Hmw3x9LiTRRXc2hD4Lhpw+0iR+/yfJ9/MtdcvHGj+XjMgFdn2Nsg1HuB7Qi0mid6Y+/UVQ/Xhz/iAGp1SxpsD2pc7+8eG19c+UuwXhqazaQtj9BZOPLp+tcIf1ETLcLFYmoc7bPSFEmb29zZXYS6zLTjfvfkAAA=="
   },
   {
     "file": "12-storefront-product-mobile-showcase",
@@ -229,6 +229,6 @@
     },
     "role": "mobile",
     "order": 12,
-    "blur": "data:image/webp;base64,UklGRswAAABXRUJQVlA4IMAAAADQBACdASoQABsAPu1iqU2ppaOiMAgBMB2JQBOkERwXAwV8gylgVv7sNVfgWQjQgAD+6GbZ3pjeeF67MSvqNlpHS003Dgr8EIx+OQrG/pJ7QC50+DtE64VNB1lPsSY8IWCAeaHlHO3uNzxZsWZnZBXt7c0izPTgtP/iMvUUx/riYP/5+cuE2Oz+x4w8vPaqNX/Wq83FI/dR4tX0F9VqnikxK7YOi51ope2IvuttGg36Q8OKQSjWbY6Rz8Rjr+gAAAA="
+    "blur": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAAAwBQCdASoQABsAPu1iqU2ppaOiMAgBMB2JQBOiP1bJHK8D3mIO7VutXmXdZ70AEvOYAAD+64sRNt8CZWubllfkt0BSyc6QQNCFzABpNxnayrnM4e/YCEHQeNp/G0mEIoCxX6+1MMuPWOanUSevvycPLSHqW7vH3cCylB06srrzawTCh1MVvOKKm6VARIguzQvLlfHzwHnrQP2xkOvWAyULhpvI8GSwFXosbAqXJPx9cadZ6AAAAA=="
   }
 ]

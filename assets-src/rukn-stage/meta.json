@@ -1,0 +1,5 @@
+{
+ "00-browser.png": { "alt": { "ar": "واجهة متجر روان على الكمبيوتر، مبني على ركن", "en": "Rawan's storefront on desktop, built on RUKN" }, "order": 0 },
+ "01-phone-home.png": { "alt": { "ar": "الصفحة الرئيسية لمتجر روان على الجوال", "en": "Rawan's store home on mobile" }, "order": 1 },
+ "02-phone-product.png": { "alt": { "ar": "صفحة منتج على الجوال مع زر إضافة للسلة ثابت", "en": "Product page on mobile with a sticky add-to-cart bar" }, "order": 2 }
+}

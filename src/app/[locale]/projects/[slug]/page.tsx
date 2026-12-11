@@ -12,6 +12,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { ExternalLink } from "@/components/Footer";
 import { ArrowUpRight } from "@/components/Icons";
 import { CountUp } from "@/components/CountUp";
+import { RuknShowcase } from "@/components/RuknShowcase";
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
 
@@ -154,11 +155,13 @@ export default async function CaseStudy({ params }: Props) {
         </Block>
         <Block id="solution" label={S.solution} locale={locale} wide>
           <p className="max-w-3xl text-lead text-ink/90">{p.solution[locale][0]}</p>
-          <ul className="mt-8 flex flex-wrap gap-2">
+          {slug !== "rukn" && <ul className="mt-8 flex flex-wrap gap-2">
             {p.features.map((f, i) => <li key={i} className="rounded-full bg-raise px-4 py-2 text-sm">{f.title[locale]}</li>)}
-          </ul>
+          </ul>}
         </Block>
       </div>
+
+      {slug === "rukn" && <RuknShowcase locale={locale} features={p.features.map((f) => f.title)} />}
 
       <section aria-labelledby="experience-h" className="bg-surface py-16 md:py-24">
         <div className="container-page">
