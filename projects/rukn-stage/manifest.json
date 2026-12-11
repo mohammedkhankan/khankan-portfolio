@@ -1,0 +1,54 @@
+[
+  {
+    "file": "00-browser",
+    "width": 1440,
+    "height": 1200,
+    "sizes": [
+      640,
+      1280,
+      1440
+    ],
+    "orientation": "landscape",
+    "alt": {
+      "ar": "واجهة متجر روان على الكمبيوتر، مبني على ركن",
+      "en": "Rawan's storefront on desktop, built on RUKN"
+    },
+    "role": "gallery",
+    "order": 0,
+    "blur": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4WAoAAAAQAAAADwAADAAAQUxQSBIAAAABD3D//4iIIBAgOJcvIaL/aWxWUDggWgAAADACAJ0BKhAADQADgFoljALELwCCtL+v8mAAAP7Hg+IMpl6cI8JoKMhKksHydpec8tkBfSlz8zm4lWjYRaK6h/LdhOaD59jw2dVlVbUJEh1JUGW4zNYgsgAAAA=="
+  },
+  {
+    "file": "01-phone-home",
+    "width": 824,
+    "height": 1684,
+    "sizes": [
+      640,
+      824
+    ],
+    "orientation": "portrait",
+    "alt": {
+      "ar": "الصفحة الرئيسية لمتجر روان على الجوال",
+      "en": "Rawan's store home on mobile"
+    },
+    "role": "mobile",
+    "order": 1,
+    "blur": "data:image/webp;base64,UklGRmgBAABXRUJQVlA4WAoAAAAQAAAADwAAIAAAQUxQSFwAAAABcCNJkqP8g+P/cXe/gE9orSyNBzHbhewxcSNiAqo+4qfodVoCM6jHyBGDiVcYTjOjQ+qBXRjtUQJf3MIDziiRjvDEdIWcwmj6d00ywzHFG7SEE9Td5o6+iXtTAVZQOCDmAAAAMAUAnQEqEAAhAD7dWqRNqKUjojVIARAbiWoAxvtsY2RqlqgR1WnxLLJZwwMIy3aamQAA4n30LfnagBvGcByNKIaWYnZ1IoMFyf+Tj5v/OfC/gGTxnXeA6k4Gtcz3fw5aC89pS4NncCLYTWiVXx41czuQEgS/3EQRNYyIImR/KKjZqQtFPwZ58hp1+R8W0qbFoAGmP9iS7A3BXJOWg6Rl1w4Vatob0Ow0PUbNWvQyfVtgbywrjYCST4Qu10QQiMGIvWh0f3PEBs68duWEcs4nk+3n8nra6N7uBx0+nahIYJHAh+QAAAA="
+  },
+  {
+    "file": "02-phone-product",
+    "width": 824,
+    "height": 1684,
+    "sizes": [
+      640,
+      824
+    ],
+    "orientation": "portrait",
+    "alt": {
+      "ar": "صفحة منتج على الجوال مع زر إضافة للسلة ثابت",
+      "en": "Product page on mobile with a sticky add-to-cart bar"
+    },
+    "role": "mobile",
+    "order": 2,
+    "blur": "data:image/webp;base64,UklGRmIBAABXRUJQVlA4WAoAAAAQAAAADwAAIAAAQUxQSFwAAAABcCNJkqP8g+P/cXe/gE9orSyNBzHbhewxcSNiAqo+4qfodVoCM6jHyBGDiVcYTjOjQ+qBXRjtUQJf3MIDziiRjvDEdIWcwmj6d00ywzHFG7SEE9Td5o6+iXtTAVZQOCDgAAAAMAUAnQEqEAAhAD7lYqZNqSWjojVYCAEgHIlqALODLBOgFyxullddqcYazdfnussOfgAA4n7TEF160IkzaX96G+NIjJrFTeolqOn1IHNPo5Wy3jHv/Z9DQhbprN7ERzQj95LXRRS7H2zimmg5qS8vAAuwOdnXNgBdxl/z7OL/pwFNU8PWyojQLgsORdaa2IffA6D4/VrSmB5sKr8kg86GdV8OBzrmFgPZ0eGCoyIWZu1xWNW88Sj+WY9cgHsxNyAFZTuXOXApz1Y8cc/wseyL/wO/gW/vnX/Htd4SQQYYgAA="
+  }
+]
